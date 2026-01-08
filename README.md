@@ -5,22 +5,22 @@
 
 Clone the repository
 
-'''bash
+```bash
  git clone https://github.com/Syed988/Complete-Medical-Chatbot-LLM-s-LangChain-Pinecone-Flask-AWS.git
-'''
+```
 
 ### Step 01- Create a conda environment after opening the repository
 
-'''bash
+```bash
 conda create -n medibot python = 3.10 -y
-'''
+```
 
-'''bash
+```bash
 conda activate medibot
-'''
+```
 
 
 ### STEP 02- install the requirements
-'''bash
+```bash
 pip install -r requirements.txt
-'''
+```
